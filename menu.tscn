@@ -1,0 +1,33 @@
+[gd_scene load_steps=2 format=3 uid="uid://7jubih8b70r5"]
+
+[ext_resource type="Script" uid="uid://bws586papxeh0" path="res://menu.gd" id="1_lti8b"]
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("1_lti8b")
+
+[node name="StartBtn" type="Button" parent="."]
+offset_left = 562.0
+offset_top = 204.0
+offset_right = 687.0
+offset_bottom = 281.0
+theme_override_font_sizes/font_size = 50
+text = "Start"
+
+[node name="SettingBtn" type="Button" parent="."]
+offset_left = 528.0
+offset_top = 321.0
+offset_right = 729.0
+offset_bottom = 398.0
+theme_override_font_sizes/font_size = 50
+text = "Settings"
+
+[node name="Button3" type="Button" parent="."]
+offset_left = 530.0
+offset_top = 442.0
+offset_right = 731.0
+offset_bottom = 519.0
+theme_override_font_sizes/font_size = 50
+text = "Exit"
+
+[connection signal="pressed" from="StartBtn" to="." method="_on_start_btn_pressed"]
+[connection signal="pressed" from="SettingBtn" to="." method="_on_setting_btn_pressed"]
